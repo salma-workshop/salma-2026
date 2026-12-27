@@ -434,3 +434,27 @@ main a:hover { color: var(--color-accent); }
   .footer-grid { grid-template-columns: 1fr; }
   .people-grid { grid-template-columns: 1fr; }
 }
+
+/* Archive notice (added when SALMA 2027 launched) */
+.archive-bar {
+  background: linear-gradient(rgba(6, 13, 26, 0.5), rgba(6, 13, 26, 0.5)), linear-gradient(90deg, #ff7a3d 0%, #f0436b 38%, #7a5cfa 70%, #1fc2e8 100%);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.archive-bar-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.55rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.archive-bar a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

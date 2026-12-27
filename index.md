@@ -45,6 +45,7 @@ All deadlines are **11:59 PM UTC-12:00** ("Anywhere on Earth").
 
 ## News
 
+- **December 2026** -- SALMA 2027 will be co-located with NAACL 2027 in San Francisco, California (June 1&ndash;5, 2027). Visit the [SALMA 2027 website](https://salma-workshop.github.io/salma-2027/).
 - **November 2026** -- Thank you for joining SALMA 2026! The [proceedings](https://aclanthology.org/volumes/2026.salma-1/) are now available on the ACL Anthology. Congratulations to our [Best Paper Award](#best-paper-awards) winners!
 - **October 2026** -- The [workshop program]({{ site.baseurl }}/program/) is now available.
 - **April 2026** -- Website launched. Stay tuned for updates!
